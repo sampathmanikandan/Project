@@ -1,0 +1,22 @@
+export const EVENT_TYPES = [
+  'Community Cleanup',
+  'Food Drive',
+  'Blood Donation',
+  'Tree Plantation',
+  'Educational Workshop',
+  'Health Camp',
+  'Sports Event',
+  'Cultural Festival',
+  'Charity Run',
+  'Animal Welfare',
+  'Senior Care',
+  'Youth Mentoring',
+  'Disaster Relief',
+  'Environmental Awareness',
+  'Tech For Good',
+  'Arts & Crafts',
+  'Music Concert',
+  'Book Fair',
+  'Career Fair',
+  'Community Meetup'
+];
